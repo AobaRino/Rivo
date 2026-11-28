@@ -1,5 +1,5 @@
 # Rivo keyword / regex supplement; use with the matching MetaCubeX domain MRS.
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/59032b3daac1d1a2643a77d6189c2a882900d54a/geo/geosite/classical/google-gemini.list
-# Modified: 2026-11-27T13:56:40.008Z; kept DOMAIN-KEYWORD / DOMAIN-REGEX only.
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/2dde1a519985f7822ed291c498f31e52a4621851/geo/geosite/classical/google-gemini.list
+# Modified: 2026-11-28T13:08:44.189Z; kept DOMAIN-KEYWORD / DOMAIN-REGEX only.
 # License: GPL-3.0; see LICENSE.MetaCubeX and SOURCES.md.
 # Rules: 0

@@ -1,6 +1,6 @@
 # Rivo rule supplements
 
-Generated at 2026-11-27T13:56:40.008Z from [MetaCubeX/meta-rules-dat@59032b3daac1d1a2643a77d6189c2a882900d54a](https://github.com/MetaCubeX/meta-rules-dat/commit/59032b3daac1d1a2643a77d6189c2a882900d54a).
+Generated at 2026-11-28T13:08:44.189Z from [MetaCubeX/meta-rules-dat@2dde1a519985f7822ed291c498f31e52a4621851](https://github.com/MetaCubeX/meta-rules-dat/commit/2dde1a519985f7822ed291c498f31e52a4621851).
 
 32 files / 176 keyword and regex rules. Files with zero rules intentionally contain comments only. No advertising category is selected.
 
